@@ -2,9 +2,6 @@
 
 # 🌳 Söğüt Ruhu: Aşiretten Cihana Ulaşan Felsefe (sogut-ruhu)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Ey oğul! Beysin... Bundan sonra öfke bize, uysallık sana. Güceniklik bize, gönül almak sana. Suçlamak bize, katlanmak sana. Geçimsizlikler, uyuşmazlıklar, anlaşmazlıklar, çatışmalar bize; adalet sana. Kötü göz, şom ağız, haksız yorum bize; bağışlama sana... Bölmek bize, bütünlemek sana. Üşengeçlik bize; gayretlendirmek, açmak, ucuzlatmak sana."* 
 > **— Şeyh Edebali'nin Osman Gazi'ye Vasiyeti / Nasihati**
 
